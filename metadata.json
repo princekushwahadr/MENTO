@@ -1,0 +1,10 @@
+{
+  "name": "MENTO",
+  "description": "Your AI-powered path from syllabus to success. Intelligent study planning, adaptive revision, AI notes, practice tests, and spaced repetition.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
